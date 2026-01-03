@@ -1,0 +1,12 @@
+{
+	"enabledMods": [
+		{
+			"path": "D:\\Windows\\Profile\\Paradox Interactive\\Victoria 3\\mod\\com"
+		},
+		{
+			"path": "D:\\Windows\\Profile\\Paradox Interactive\\Victoria 3\\mod\\ministries"
+		}
+	],
+	"disabledDLC": [],
+	"enabledUGC": []
+}

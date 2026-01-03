@@ -1,0 +1,22 @@
+{
+  "name": "[1.12] Ministries",
+  "id": "com.github.Victoria-3-Modding-Co-op.ministries",
+  "version": "1.0.0",
+  "game_id": "victoria3",
+  "supported_game_version": "1.12.*",
+  "short_description": "",
+  "tags": [
+    "Gameplay",
+    "Utilities",
+    "1.12"
+  ],
+  "relationships": [
+    {
+      "rel_type": "dependency",
+      "id": "com.github.Victoria-3-Modding-Co-op.Community-Mod-Framework",
+      "display_name": "Community Mod Framework",
+      "resource_type": "mod",
+      "version": "1.*"
+    }
+  ]
+}
